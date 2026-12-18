@@ -1,0 +1,105 @@
+name: Update Channels JSON
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch & Transform JSON
+        run: |
+          curl -o input.json https://bugsfreeweb.github.io/LiveTVCollector/LiveTV/Arabic/LiveTV.json
+
+          cat << 'EOF' > transform.js
+          const fs = require("fs");
+
+          const raw = JSON.parse(fs.readFileSync("input.json", "utf-8"));
+
+          const ORDER = ["General", "Music", "Religious"];
+
+          const cleanName = (name) => {
+            return name
+              .replace(/\(.*?\)/g, "")
+              .replace(/\[.*?\]/g, "")
+              .replace(/\{.*?\}/g, "") 
+              .replace(/\s+/g, " ")
+              .trim();
+          };
+
+          const makeId = (name) => {
+            return name
+              .toLowerCase()
+              .replace(/[^a-z0-9]+/g, "-")
+              .replace(/(^-|-$)/g, "");
+          };
+
+          const isSecureUrl = (url) => {
+            if (!url || url === "") return false; 
+            return url.startsWith("https://");
+          };
+
+          const result = [];
+          const channels = raw.channels || {};
+          const processChannel = (ch) => {
+            const imageUrl = ch.logo || "";
+            const streamUrl = ch.url || "";
+            
+            if (isSecureUrl(streamUrl) && (imageUrl === "" || isSecureUrl(imageUrl))) {
+              const cleaned = cleanName(ch.name || "");
+              result.push({
+                id: makeId(cleaned),
+                name: cleaned,
+                image_url: imageUrl,
+                stream_url: streamUrl
+              });
+            } else {
+              console.log(`⛔ Excluded : ${ch.name} (Insecure link : ${streamUrl || imageUrl})`);
+            }
+          };
+          
+          ORDER.forEach(cat => {
+            (channels[cat] || []).forEach(processChannel);
+          });
+          
+          Object.keys(channels).forEach(cat => {
+            if (ORDER.includes(cat)) return;
+            (channels[cat] || []).forEach(processChannel);
+          });
+
+          fs.mkdirSync("assets", { recursive: true });
+
+          fs.writeFileSync(
+            "assets/channels.json",
+            JSON.stringify(result, null, 2)
+          );
+
+          console.log(`✅ : ${result.length}`);
+          EOF
+
+          node transform.js
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+
+          git add assets/channels.json
+
+          git diff --cached --quiet || git commit -m "Update channels.json (only HTTPS links)"
+
+          git push
