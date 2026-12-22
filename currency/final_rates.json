@@ -47,7 +47,7 @@
         "flag": "https://flagcdn.com/af.svg",
         "t_code": "AFN",
         "symbol_position": "end",
-        "rate": 67.0
+        "rate": 66.0
     },
     "ALL": {
         "symbol": "ALL",
@@ -67,7 +67,7 @@
         "flag": "https://flagcdn.com/am.svg",
         "t_code": "AMD",
         "symbol_position": "end",
-        "rate": 360.0
+        "rate": 359.0
     },
     "ARS": {
         "symbol": "AR$",
@@ -77,7 +77,7 @@
         "flag": "https://flagcdn.com/ar.svg",
         "t_code": "ARS",
         "symbol_position": "start",
-        "rate": 1623.89
+        "rate": 1629.35
     },
     "AUD": {
         "symbol": "AU$",
@@ -117,7 +117,7 @@
         "flag": "https://flagcdn.com/bd.svg",
         "t_code": "BDT",
         "symbol_position": "start",
-        "rate": 124.93
+        "rate": 125.15
     },
     "BGN": {
         "symbol": "BGN",
@@ -127,7 +127,7 @@
         "flag": "https://flagcdn.com/bg.svg",
         "t_code": "BGN",
         "symbol_position": "end",
-        "rate": 1.81
+        "rate": 1.83
     },
     "BHD": {
         "symbol": "BD",
@@ -137,7 +137,7 @@
         "flag": "https://flagcdn.com/bh.svg",
         "t_code": "BHD",
         "symbol_position": "end",
-        "rate": 0.378
+        "rate": 0.376
     },
     "BIF": {
         "symbol": "FBu",
@@ -147,7 +147,7 @@
         "flag": "https://flagcdn.com/bi.svg",
         "t_code": "BIF",
         "symbol_position": "end",
-        "rate": 3016.0
+        "rate": 3012.0
     },
     "BND": {
         "symbol": "BN$",
@@ -167,7 +167,7 @@
         "flag": "https://flagcdn.com/bo.svg",
         "t_code": "BOB",
         "symbol_position": "start",
-        "rate": 11.79
+        "rate": 11.76
     },
     "BRL": {
         "symbol": "R$",
@@ -177,7 +177,7 @@
         "flag": "https://flagcdn.com/br.svg",
         "t_code": "BRL",
         "symbol_position": "start",
-        "rate": 5.68
+        "rate": 5.64
     },
     "BWP": {
         "symbol": "BWP",
@@ -197,7 +197,7 @@
         "flag": "https://flagcdn.com/by.svg",
         "t_code": "BYN",
         "symbol_position": "end",
-        "rate": 3.04
+        "rate": 3.03
     },
     "BZD": {
         "symbol": "BZ$",
@@ -217,7 +217,7 @@
         "flag": "https://flagcdn.com/cd.svg",
         "t_code": "CDF",
         "symbol_position": "end",
-        "rate": 2315.0
+        "rate": 2317.75
     },
     "CHF": {
         "symbol": "CHF",
@@ -237,7 +237,7 @@
         "flag": "https://flagcdn.com/cl.svg",
         "t_code": "CLP",
         "symbol_position": "start",
-        "rate": 1012.0
+        "rate": 1004.0
     },
     "CNY": {
         "symbol": "CN¥",
@@ -257,7 +257,7 @@
         "flag": "https://flagcdn.com/co.svg",
         "t_code": "COP",
         "symbol_position": "start",
-        "rate": 3435.0
+        "rate": 3448.0
     },
     "CRC": {
         "symbol": "₡",
@@ -277,7 +277,7 @@
         "flag": "https://flagcdn.com/cv.svg",
         "t_code": "CVE",
         "symbol_position": "start",
-        "rate": 103.29
+        "rate": 103.2
     },
     "CZK": {
         "symbol": "Kč",
@@ -287,7 +287,7 @@
         "flag": "https://flagcdn.com/cz.svg",
         "t_code": "CZK",
         "symbol_position": "end",
-        "rate": 22.92
+        "rate": 22.89
     },
     "DJF": {
         "symbol": "Fdj",
@@ -317,7 +317,7 @@
         "flag": "https://flagcdn.com/do.svg",
         "t_code": "DOP",
         "symbol_position": "start",
-        "rate": 61.56
+        "rate": 61.7
     },
     "DZD": {
         "symbol": "DA",
@@ -327,7 +327,17 @@
         "flag": "https://flagcdn.com/dz.svg",
         "t_code": "DZD",
         "symbol_position": "end",
-        "rate": 140.45
+        "rate": 140.16
+    },
+    "EEK": {
+        "symbol": "Ekr",
+        "name": "Estonian Kroon",
+        "symbol_native": "Ekr",
+        "decimal_digits": 2,
+        "flag": "https://flagcdn.com/ee.svg",
+        "t_code": "EEK",
+        "symbol_position": "end",
+        "rate": 14.64
     },
     "EGP": {
         "symbol": "EGP",
@@ -337,7 +347,7 @@
         "flag": "https://flagcdn.com/eg.svg",
         "t_code": "EGP",
         "symbol_position": "end",
-        "rate": 54.25
+        "rate": 53.95
     },
     "ERN": {
         "symbol": "Nfk",
@@ -347,7 +357,7 @@
         "flag": "https://flagcdn.com/er.svg",
         "t_code": "ERN",
         "symbol_position": "start",
-        "rate": 15.0
+        "rate": 15
     },
     "ETB": {
         "symbol": "Br",
@@ -357,7 +367,7 @@
         "flag": "https://flagcdn.com/et.svg",
         "t_code": "ETB",
         "symbol_position": "start",
-        "rate": 162.23
+        "rate": 161.89
     },
     "GBP": {
         "symbol": "£",
@@ -387,7 +397,7 @@
         "flag": "https://flagcdn.com/gh.svg",
         "t_code": "GHS",
         "symbol_position": "start",
-        "rate": 12.02
+        "rate": 11.99
     },
     "GNF": {
         "symbol": "FG",
@@ -397,7 +407,7 @@
         "flag": "https://flagcdn.com/gn.svg",
         "t_code": "GNF",
         "symbol_position": "end",
-        "rate": 8975.0
+        "rate": 8969.0
     },
     "GTQ": {
         "symbol": "GTQ",
@@ -407,7 +417,7 @@
         "flag": "https://flagcdn.com/gt.svg",
         "t_code": "GTQ",
         "symbol_position": "start",
-        "rate": 7.68
+        "rate": 7.66
     },
     "HKD": {
         "symbol": "HK$",
@@ -427,7 +437,7 @@
         "flag": "https://flagcdn.com/hn.svg",
         "t_code": "HNL",
         "symbol_position": "start",
-        "rate": 26.93
+        "rate": 26.88
     },
     "HRK": {
         "symbol": "kn",
@@ -437,7 +447,7 @@
         "flag": "https://flagcdn.com/hr.svg",
         "t_code": "HRK",
         "symbol_position": "end",
-        "rate": 6.99
+        "rate": 7.05
     },
     "HUF": {
         "symbol": "Ft",
@@ -457,7 +467,7 @@
         "flag": "https://flagcdn.com/id.svg",
         "t_code": "IDR",
         "symbol_position": "start",
-        "rate": 18419.0
+        "rate": 18430.0
     },
     "ILS": {
         "symbol": "₪",
@@ -467,7 +477,7 @@
         "flag": "https://flagcdn.com/il.svg",
         "t_code": "ILS",
         "symbol_position": "start",
-        "rate": 3.32
+        "rate": 3.33
     },
     "INR": {
         "symbol": "Rs",
@@ -477,7 +487,7 @@
         "flag": "https://flagcdn.com/in.svg",
         "t_code": "INR",
         "symbol_position": "end",
-        "rate": 92.35
+        "rate": 92.51
     },
     "IQD": {
         "symbol": "IQD",
@@ -487,7 +497,7 @@
         "flag": "https://flagcdn.com/iq.svg",
         "t_code": "IQD",
         "symbol_position": "end",
-        "rate": 1521.0
+        "rate": 1518.0
     },
     "IRR": {
         "symbol": "IRR",
@@ -497,7 +507,7 @@
         "flag": "https://flagcdn.com/ir.svg",
         "t_code": "IRR",
         "symbol_position": "end",
-        "rate": 2032334.0
+        "rate": 2032537.0
     },
     "ISK": {
         "symbol": "Ikr",
@@ -507,7 +517,7 @@
         "flag": "https://flagcdn.com/is.svg",
         "t_code": "ISK",
         "symbol_position": "end",
-        "rate": 128.0
+        "rate": 127.0
     },
     "JMD": {
         "symbol": "J$",
@@ -517,7 +527,7 @@
         "flag": "https://flagcdn.com/jm.svg",
         "t_code": "JMD",
         "symbol_position": "start",
-        "rate": 159.25
+        "rate": 158.67
     },
     "JOD": {
         "symbol": "JD",
@@ -547,7 +557,7 @@
         "flag": "https://flagcdn.com/ke.svg",
         "t_code": "KES",
         "symbol_position": "start",
-        "rate": 130.39
+        "rate": 130.37
     },
     "KHR": {
         "symbol": "KHR",
@@ -557,7 +567,7 @@
         "flag": "https://flagcdn.com/kh.svg",
         "t_code": "KHR",
         "symbol_position": "end",
-        "rate": 4082.15
+        "rate": 4079.29
     },
     "KMF": {
         "symbol": "CF",
@@ -577,7 +587,7 @@
         "flag": "https://flagcdn.com/kr.svg",
         "t_code": "KRW",
         "symbol_position": "start",
-        "rate": 1336.0
+        "rate": 1339.0
     },
     "KWD": {
         "symbol": "KD",
@@ -587,7 +597,7 @@
         "flag": "https://flagcdn.com/kw.svg",
         "t_code": "KWD",
         "symbol_position": "end",
-        "rate": 0.309
+        "rate": 0.312
     },
     "KZT": {
         "symbol": "KZT",
@@ -597,7 +607,7 @@
         "flag": "https://flagcdn.com/kz.svg",
         "t_code": "KZT",
         "symbol_position": "end",
-        "rate": 465.59
+        "rate": 464.14
     },
     "LBP": {
         "symbol": "LB£",
@@ -607,7 +617,7 @@
         "flag": "https://flagcdn.com/lb.svg",
         "t_code": "LBP",
         "symbol_position": "end",
-        "rate": 89756.0
+        "rate": 89804.0
     },
     "LKR": {
         "symbol": "SLRs",
@@ -617,7 +627,7 @@
         "flag": "https://flagcdn.com/lk.svg",
         "t_code": "LKR",
         "symbol_position": "start",
-        "rate": 334.06
+        "rate": 333.57
     },
     "LTL": {
         "symbol": "Lt",
@@ -627,7 +637,7 @@
         "flag": "https://flagcdn.com/lt.svg",
         "t_code": "LTL",
         "symbol_position": "end",
-        "rate": 2.95
+        "rate": 3.23
     },
     "LVL": {
         "symbol": "Ls",
@@ -637,7 +647,7 @@
         "flag": "https://flagcdn.com/lv.svg",
         "t_code": "LVL",
         "symbol_position": "end",
-        "rate": 0.6
+        "rate": 0.66
     },
     "LYD": {
         "symbol": "LD",
@@ -647,7 +657,7 @@
         "flag": "https://flagcdn.com/ly.svg",
         "t_code": "LYD",
         "symbol_position": "end",
-        "rate": 6.551
+        "rate": 6.559
     },
     "MAD": {
         "symbol": "MAD",
@@ -657,7 +667,7 @@
         "flag": "https://flagcdn.com/ma.svg",
         "t_code": "MAD",
         "symbol_position": "end",
-        "rate": 10.38
+        "rate": 10.36
     },
     "MDL": {
         "symbol": "MDL",
@@ -667,7 +677,7 @@
         "flag": "https://flagcdn.com/md.svg",
         "t_code": "MDL",
         "symbol_position": "end",
-        "rate": 18.65
+        "rate": 18.6
     },
     "MGA": {
         "symbol": "MGA",
@@ -677,7 +687,7 @@
         "flag": "https://flagcdn.com/mg.svg",
         "t_code": "MGA",
         "symbol_position": "start",
-        "rate": 4634.0
+        "rate": 4567.0
     },
     "MKD": {
         "symbol": "MKD",
@@ -687,7 +697,7 @@
         "flag": "https://flagcdn.com/mk.svg",
         "t_code": "MKD",
         "symbol_position": "end",
-        "rate": 57.71
+        "rate": 57.59
     },
     "MMK": {
         "symbol": "MMK",
@@ -707,7 +717,7 @@
         "flag": "https://flagcdn.com/mo.svg",
         "t_code": "MOP",
         "symbol_position": "start",
-        "rate": 8.1
+        "rate": 8.07
     },
     "MUR": {
         "symbol": "MURs",
@@ -727,7 +737,7 @@
         "flag": "https://flagcdn.com/mx.svg",
         "t_code": "MXN",
         "symbol_position": "start",
-        "rate": 20.1
+        "rate": 19.98
     },
     "MYR": {
         "symbol": "RM",
@@ -737,7 +747,7 @@
         "flag": "https://flagcdn.com/my.svg",
         "t_code": "MYR",
         "symbol_position": "start",
-        "rate": 4.19
+        "rate": 4.18
     },
     "MZN": {
         "symbol": "MTn",
@@ -747,7 +757,7 @@
         "flag": "https://flagcdn.com/mz.svg",
         "t_code": "MZN",
         "symbol_position": "start",
-        "rate": 63.55
+        "rate": 63.82
     },
     "NAD": {
         "symbol": "N$",
@@ -757,7 +767,7 @@
         "flag": "https://flagcdn.com/na.svg",
         "t_code": "NAD",
         "symbol_position": "start",
-        "rate": 17.76
+        "rate": 17.72
     },
     "NGN": {
         "symbol": "₦",
@@ -767,7 +777,7 @@
         "flag": "https://flagcdn.com/ng.svg",
         "t_code": "NGN",
         "symbol_position": "start",
-        "rate": 1378.34
+        "rate": 1393.27
     },
     "NIO": {
         "symbol": "C$",
@@ -777,7 +787,7 @@
         "flag": "https://flagcdn.com/ni.svg",
         "t_code": "NIO",
         "symbol_position": "start",
-        "rate": 36.88
+        "rate": 36.82
     },
     "NOK": {
         "symbol": "Nkr",
@@ -797,7 +807,7 @@
         "flag": "https://flagcdn.com/np.svg",
         "t_code": "NPR",
         "symbol_position": "end",
-        "rate": 147.95
+        "rate": 148.09
     },
     "NZD": {
         "symbol": "NZ$",
@@ -807,7 +817,7 @@
         "flag": "https://flagcdn.com/nz.svg",
         "t_code": "NZD",
         "symbol_position": "start",
-        "rate": 1.87
+        "rate": 1.86
     },
     "OMR": {
         "symbol": "OMR",
@@ -827,7 +837,7 @@
         "flag": "https://flagcdn.com/pa.svg",
         "t_code": "PAB",
         "symbol_position": "start",
-        "rate": 1.0
+        "rate": 1
     },
     "PEN": {
         "symbol": "S/.",
@@ -847,7 +857,7 @@
         "flag": "https://flagcdn.com/ph.svg",
         "t_code": "PHP",
         "symbol_position": "start",
-        "rate": 64.19
+        "rate": 64.2
     },
     "PKR": {
         "symbol": "PKRs",
@@ -867,7 +877,7 @@
         "flag": "https://flagcdn.com/pl.svg",
         "t_code": "PLN",
         "symbol_position": "end",
-        "rate": 4.15
+        "rate": 4.14
     },
     "PYG": {
         "symbol": "₲",
@@ -877,7 +887,7 @@
         "flag": "https://flagcdn.com/py.svg",
         "t_code": "PYG",
         "symbol_position": "start",
-        "rate": 6278.0
+        "rate": 6266.0
     },
     "QAR": {
         "symbol": "QR",
@@ -887,7 +897,7 @@
         "flag": "https://flagcdn.com/qa.svg",
         "t_code": "QAR",
         "symbol_position": "end",
-        "rate": 3.66
+        "rate": 3.64
     },
     "RON": {
         "symbol": "RON",
@@ -897,7 +907,7 @@
         "flag": "https://flagcdn.com/ro.svg",
         "t_code": "RON",
         "symbol_position": "end",
-        "rate": 5.0
+        "rate": 5.01
     },
     "RSD": {
         "symbol": "din.",
@@ -917,7 +927,7 @@
         "flag": "https://flagcdn.com/ru.svg",
         "t_code": "RUB",
         "symbol_position": "end",
-        "rate": 83.45
+        "rate": 82.75
     },
     "RWF": {
         "symbol": "RWF",
@@ -927,7 +937,7 @@
         "flag": "https://flagcdn.com/rw.svg",
         "t_code": "RWF",
         "symbol_position": "end",
-        "rate": 1482.0
+        "rate": 1479.0
     },
     "SAR": {
         "symbol": "SR",
@@ -937,7 +947,7 @@
         "flag": "https://flagcdn.com/sa.svg",
         "t_code": "SAR",
         "symbol_position": "end",
-        "rate": 3.76
+        "rate": 3.75
     },
     "SDG": {
         "symbol": "SDG",
@@ -947,7 +957,7 @@
         "flag": "https://flagcdn.com/sd.svg",
         "t_code": "SDG",
         "symbol_position": "start",
-        "rate": 601.5
+        "rate": 600.22
     },
     "SEK": {
         "symbol": "Skr",
@@ -957,7 +967,7 @@
         "flag": "https://flagcdn.com/se.svg",
         "t_code": "SEK",
         "symbol_position": "end",
-        "rate": 10.53
+        "rate": 10.51
     },
     "SGD": {
         "symbol": "S$",
@@ -977,7 +987,7 @@
         "flag": "https://flagcdn.com/so.svg",
         "t_code": "SOS",
         "symbol_position": "start",
-        "rate": 573.0
+        "rate": 572.0
     },
     "SYP": {
         "symbol": "SY£",
@@ -987,7 +997,7 @@
         "flag": "https://flagcdn.com/sy.svg",
         "t_code": "SYP",
         "symbol_position": "end",
-        "rate": 13002.0
+        "rate": 13003.0
     },
     "THB": {
         "symbol": "฿",
@@ -997,7 +1007,7 @@
         "flag": "https://flagcdn.com/th.svg",
         "t_code": "THB",
         "symbol_position": "start",
-        "rate": 34.16
+        "rate": 34.13
     },
     "TND": {
         "symbol": "DT",
@@ -1007,7 +1017,7 @@
         "flag": "https://flagcdn.com/tn.svg",
         "t_code": "TND",
         "symbol_position": "end",
-        "rate": 3.093
+        "rate": 3.109
     },
     "TOP": {
         "symbol": "T$",
@@ -1027,7 +1037,7 @@
         "flag": "https://flagcdn.com/tr.svg",
         "t_code": "TRY",
         "symbol_position": "end",
-        "rate": 51.44
+        "rate": 51.47
     },
     "TTD": {
         "symbol": "TT$",
@@ -1037,7 +1047,7 @@
         "flag": "https://flagcdn.com/tt.svg",
         "t_code": "TTD",
         "symbol_position": "start",
-        "rate": 6.8
+        "rate": 6.79
     },
     "TWD": {
         "symbol": "NT$",
@@ -1047,7 +1057,7 @@
         "flag": "https://flagcdn.com/tw.svg",
         "t_code": "TWD",
         "symbol_position": "start",
-        "rate": 33.05
+        "rate": 33.11
     },
     "TZS": {
         "symbol": "TSh",
@@ -1067,7 +1077,7 @@
         "flag": "https://flagcdn.com/ua.svg",
         "t_code": "UAH",
         "symbol_position": "end",
-        "rate": 45.36
+        "rate": 45.26
     },
     "UGX": {
         "symbol": "USh",
@@ -1077,7 +1087,7 @@
         "flag": "https://flagcdn.com/ug.svg",
         "t_code": "UGX",
         "symbol_position": "start",
-        "rate": 4340.0
+        "rate": 4321.0
     },
     "UYU": {
         "symbol": "$U",
@@ -1087,7 +1097,7 @@
         "flag": "https://flagcdn.com/uy.svg",
         "t_code": "UYU",
         "symbol_position": "start",
-        "rate": 41.92
+        "rate": 41.65
     },
     "UZS": {
         "symbol": "UZS",
@@ -1097,7 +1107,17 @@
         "flag": "https://flagcdn.com/uz.svg",
         "t_code": "UZS",
         "symbol_position": "end",
-        "rate": 12206.0
+        "rate": 12103.0
+    },
+    "VEF": {
+        "symbol": "Bs.F.",
+        "name": "Venezuelan Bolívar",
+        "symbol_native": "VEF",
+        "decimal_digits": 2,
+        "flag": "https://flagcdn.com/ve.svg",
+        "t_code": "VEF",
+        "symbol_position": "start",
+        "rate": 94526457.43
     },
     "VND": {
         "symbol": "₫",
@@ -1107,7 +1127,7 @@
         "flag": "https://flagcdn.com/vn.svg",
         "t_code": "VND",
         "symbol_position": "end",
-        "rate": 26103.0
+        "rate": 26112.0
     },
     "XAF": {
         "symbol": "FCFA",
@@ -1147,7 +1167,7 @@
         "flag": "https://flagcdn.com/za.svg",
         "t_code": "ZAR",
         "symbol_position": "start",
-        "rate": 17.73
+        "rate": 17.72
     },
     "ZMK": {
         "symbol": "ZK",
@@ -1157,7 +1177,7 @@
         "flag": "https://flagcdn.com/zm.svg",
         "t_code": "ZMK",
         "symbol_position": "start",
-        "rate": 9001.0
+        "rate": 22351.0
     },
     "ZWL": {
         "symbol": "ZWL$",
@@ -1167,6 +1187,6 @@
         "flag": "https://flagcdn.com/zw.svg",
         "t_code": "ZWL",
         "symbol_position": "start",
-        "rate": 322.0
+        "rate": 66711.0
     }
 }
